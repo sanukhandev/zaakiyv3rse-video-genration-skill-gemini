@@ -47,3 +47,6 @@ Default recommended 4K vertical is 2160×3840 physical, logical 1080×1920, DPR 
 
 ## Rights and distribution
 The package is a freshly written implementation based on inspected concepts; original third-party media, links, names and code are not carried forward. No license for third-party materials was assumed. The included original synthetic SFX were generated locally. No publishing or official brand authorization performed. The original project software, documentation and bundled synthetic sound effects are released under the [MIT License](LICENSE), Copyright (c) 2026 Sanu Khan. Third-party fonts, logos, music and other user-supplied assets remain subject to their respective licenses. The MIT License does not grant rights to third-party trademarks or assets. The npm package remains private to prevent accidental registry publishing.
+
+## V2 roadmap and watermark
+See [performance-first roadmap](docs/V2-ROADMAP.md). The watermark is an offline Anta SVG, physical bottom-left, fixed opacity 0.1, normalized fontSize default 12 (previously 28). Legacy compositions with opacity 0.3 must migrate to 0.1. Existing verification records are historical; rerun tests and renders before release.

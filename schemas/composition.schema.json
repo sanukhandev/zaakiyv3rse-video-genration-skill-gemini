@@ -345,7 +345,7 @@
               "const": "ZaakiyV3RSE"
             },
             "opacity": {
-              "const": 0.3
+              "const": 0.1
             },
             "position": {
               "const": "bottom-left"

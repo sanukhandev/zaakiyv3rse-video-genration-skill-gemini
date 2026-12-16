@@ -36,13 +36,28 @@ jobs:
   smoke:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      ZAAKIY_CHROME_STARTUP_MS: '60000'
+      ZAAKIY_CHROME_STARTUP_ATTEMPTS: '2'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-ui-core
-      - run: node cli.mjs doctor
+      - name: Select native Chrome binary (sandbox stays enabled)
+        shell: bash
+        run: |
+          set -euo pipefail
+          chrome="$(command -v google-chrome || command -v google-chrome-stable || true)"
+          if [[ -z "$chrome" ]]; then
+            echo 'Native Google Chrome not found on runner' >&2
+            exit 1
+          fi
+          "$chrome" --version
+          echo "CHROME_PATH=$chrome" >> "$GITHUB_ENV"
+          id
+      - run: node cli.mjs doctor --browser
       - name: Disk render with Malayalam and fixed watermark
         run: node cli.mjs render examples/smoke-ml.json --out output/disk.mp4 --disk-frames
       - name: Streaming render

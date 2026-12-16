@@ -1,7 +1,20 @@
 {
-  "name": "zaakiyv3rse-video-skill", "version": "1.0.0", "private": true,
+  "name": "zaakiyv3rse-video-skill",
+  "version": "1.0.0",
+  "private": true,
   "description": "JSON-driven multilingual motion graphics production skill",
-  "type": "module", "engines": {"node": ">=22"},
-  "bin": {"zaakiy-video": "./cli.mjs"},
-  "scripts": {"test": "node --test tests/*.test.mjs", "validate": "node cli.mjs validate examples/demo.json", "demo": "node cli.mjs render examples/demo.json --out output/demo.mp4"}
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "zaakiy-video": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node cli.mjs validate examples/demo.json",
+    "demo": "node cli.mjs render examples/demo.json --out output/demo.mp4"
+  },
+  "license": "MIT",
+  "author": "Sanu Khan"
 }

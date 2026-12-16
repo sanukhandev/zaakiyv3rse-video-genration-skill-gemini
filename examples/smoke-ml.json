@@ -1,0 +1,174 @@
+{
+  "version": "1.0",
+  "project": {
+    "title": "Multilingual smoke test",
+    "locale": "ml-IN",
+    "direction": "auto",
+    "duration": 2,
+    "fps": 12,
+    "width": 540,
+    "height": 960,
+    "scale": 1,
+    "workers": 2,
+    "seed": 42,
+    "format": "mp4",
+    "maxSizeMB": 20,
+    "crf": 18,
+    "preset": "ultrafast",
+    "quality": "png"
+  },
+  "brand": {
+    "name": "ZaakiyV3RSE",
+    "theme": {
+      "background": "#101525",
+      "surface": "#202A40",
+      "text": "#F8FAFC",
+      "muted": "#A9B6CB",
+      "primary": "#52E0C4",
+      "secondary": "#8B9BFF",
+      "accent": "#F5BA74",
+      "glow": "#263B59"
+    },
+    "fonts": {
+      "display": {
+        "family": "Noto Sans"
+      },
+      "body": {
+        "family": "Noto Sans"
+      },
+      "mono": {
+        "family": "monospace"
+      },
+      "fallbacks": [
+        "Noto Sans Malayalam",
+        "Noto Sans Arabic",
+        "sans-serif"
+      ]
+    },
+    "guidelines": {
+      "tone": "Precise, elegant, technical",
+      "visualStyle": "Editorial dark studio, restrained luminous accents",
+      "avoid": [
+        "Clutter",
+        "unverified statistics",
+        "unlicensed assets"
+      ],
+      "safeZone": {
+        "top": 0.1,
+        "bottom": 0.17,
+        "left": 0.09,
+        "right": 0.09
+      },
+      "logoClearSpace": 28,
+      "logoPosition": "none",
+      "logoSize": 100
+    },
+    "watermark": {
+      "text": "ZaakiyV3RSE",
+      "opacity": 0.3,
+      "position": "bottom-left",
+      "color": "#F8FAFC",
+      "fontSize": 28,
+      "margin": 40
+    }
+  },
+  "creative": {
+    "audience": "Developers and creative technologists",
+    "platform": "Reels",
+    "goal": "Demonstrate a JSON motion system",
+    "script": "Motion by design. Make every frame intentional.",
+    "style": "Elegant editorial",
+    "pace": "balanced",
+    "cta": "Create with intent",
+    "captions": false
+  },
+  "assets": [],
+  "audio": {
+    "voiceSpeed": 1,
+    "voiceGain": 1,
+    "musicGain": 0.12,
+    "ducking": true,
+    "lufs": -14,
+    "truePeak": -1.5,
+    "lra": 9,
+    "bitrateKbps": 192,
+    "cues": []
+  },
+  "scenes": [
+    {
+      "id": "one",
+      "start": 0,
+      "end": 1,
+      "background": "studio",
+      "elements": [
+        {
+          "id": "ml",
+          "type": "text",
+          "x": 100,
+          "y": 280,
+          "width": 800,
+          "height": 220,
+          "text": "പുതിയ കാലം",
+          "fontSize": 90,
+          "enter": {
+            "preset": "spring",
+            "duration": 0.35
+          }
+        },
+        {
+          "id": "wave",
+          "type": "waveform",
+          "x": 150,
+          "y": 540,
+          "width": 700,
+          "height": 120,
+          "enter": {
+            "preset": "fade",
+            "duration": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "start": 1,
+      "end": 2,
+      "background": "glow-grid",
+      "transition": {
+        "type": "crossfade",
+        "duration": 0.25
+      },
+      "elements": [
+        {
+          "id": "counter",
+          "type": "counter",
+          "x": 100,
+          "y": 270,
+          "width": 800,
+          "height": 200,
+          "to": 12345,
+          "prefix": "₹",
+          "fontSize": 85,
+          "enter": {
+            "preset": "counter",
+            "duration": 0.5
+          }
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 100,
+          "y": 550,
+          "width": 800,
+          "height": 120,
+          "text": "ചലനത്തിന്റെ ശക്തി",
+          "fontSize": 55,
+          "enter": {
+            "preset": "typewriter",
+            "duration": 0.4
+          }
+        }
+      ]
+    }
+  ]
+}

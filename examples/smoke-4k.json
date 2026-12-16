@@ -1,0 +1,135 @@
+{
+  "version": "1.0",
+  "project": {
+    "title": "4K export certification sample",
+    "locale": "en-US",
+    "direction": "auto",
+    "duration": 0.5,
+    "fps": 30,
+    "width": 2160,
+    "height": 3840,
+    "scale": 2,
+    "workers": 2,
+    "seed": 42,
+    "format": "mp4",
+    "maxSizeMB": 20,
+    "crf": 18,
+    "preset": "ultrafast",
+    "quality": "png"
+  },
+  "brand": {
+    "name": "ZaakiyV3RSE",
+    "theme": {
+      "background": "#101525",
+      "surface": "#202A40",
+      "text": "#F8FAFC",
+      "muted": "#A9B6CB",
+      "primary": "#52E0C4",
+      "secondary": "#8B9BFF",
+      "accent": "#F5BA74",
+      "glow": "#263B59"
+    },
+    "fonts": {
+      "display": {
+        "family": "Noto Sans"
+      },
+      "body": {
+        "family": "Noto Sans"
+      },
+      "mono": {
+        "family": "monospace"
+      },
+      "fallbacks": [
+        "Noto Sans Malayalam",
+        "Noto Sans Arabic",
+        "sans-serif"
+      ]
+    },
+    "guidelines": {
+      "tone": "Precise, elegant, technical",
+      "visualStyle": "Editorial dark studio, restrained luminous accents",
+      "avoid": [
+        "Clutter",
+        "unverified statistics",
+        "unlicensed assets"
+      ],
+      "safeZone": {
+        "top": 0.1,
+        "bottom": 0.17,
+        "left": 0.09,
+        "right": 0.09
+      },
+      "logoClearSpace": 28,
+      "logoPosition": "none",
+      "logoSize": 100
+    },
+    "watermark": {
+      "text": "ZaakiyV3RSE",
+      "opacity": 0.3,
+      "position": "bottom-left",
+      "color": "#F8FAFC",
+      "fontSize": 28,
+      "margin": 40
+    }
+  },
+  "creative": {
+    "audience": "Developers and creative technologists",
+    "platform": "Reels",
+    "goal": "Demonstrate a JSON motion system",
+    "script": "Motion by design. Make every frame intentional.",
+    "style": "Elegant editorial",
+    "pace": "balanced",
+    "cta": "Create with intent",
+    "captions": false
+  },
+  "assets": [],
+  "audio": {
+    "voiceSpeed": 1,
+    "voiceGain": 1,
+    "musicGain": 0.12,
+    "ducking": true,
+    "lufs": -14,
+    "truePeak": -1.5,
+    "lra": 9,
+    "bitrateKbps": 192,
+    "cues": []
+  },
+  "scenes": [
+    {
+      "id": "4k",
+      "start": 0,
+      "end": 0.5,
+      "background": "glow-grid",
+      "elements": [
+        {
+          "id": "hero",
+          "type": "text",
+          "x": 100,
+          "y": 300,
+          "width": 800,
+          "height": 200,
+          "text": "Native 4K",
+          "fontSize": 92,
+          "enter": {
+            "preset": "spring",
+            "duration": 0.25
+          }
+        },
+        {
+          "id": "mark",
+          "type": "shape",
+          "x": 370,
+          "y": 530,
+          "width": 260,
+          "height": 160,
+          "shape": "ring",
+          "color": "#52E0C4",
+          "enter": {
+            "preset": "draw",
+            "duration": 0.3
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "topic": null,
+  "objective": null,
+  "audience": null,
+  "platform": null,
+  "script": null,
+  "scriptMode": "generate-or-use-provided",
+  "locale": null,
+  "direction": "auto",
+  "secondaryLocale": null,
+  "technicalTermsPolicy": "preserve established English terms where natural",
+  "tone": null,
+  "durationSeconds": null,
+  "aspectRatio": null,
+  "resolution": null,
+  "fps": 30,
+  "visualStyle": null,
+  "pace": null,
+  "brand": {
+    "name": null,
+    "themePreset": null,
+    "customTheme": null,
+    "logoPath": null,
+    "logoPosition": null,
+    "logoSize": null,
+    "logoClearSpace": null,
+    "fonts": null,
+    "guidelines": null,
+    "safeZone": null,
+    "watermark": {
+      "text": "ZaakiyV3RSE",
+      "opacity": 0.3,
+      "position": "bottom-left",
+      "color": null,
+      "fontSize": 28,
+      "margin": 40
+    }
+  },
+  "narration": {
+    "mode": null,
+    "voiceoverPath": null,
+    "voiceProvider": null,
+    "voiceId": null,
+    "voiceStyle": null,
+    "speed": null,
+    "wordTimestampsPath": null
+  },
+  "captions": {
+    "enabled": null,
+    "styleNotes": null,
+    "timingFile": null
+  },
+  "audio": {
+    "musicPath": null,
+    "musicMood": null,
+    "musicGain": null,
+    "voiceGain": 1,
+    "ducking": true,
+    "sfxPreference": null,
+    "lufs": -14,
+    "truePeak": -1.5,
+    "lra": 9,
+    "bitrateKbps": 192
+  },
+  "assets": {
+    "provided": [],
+    "allowedSources": [],
+    "allowGeneratedImages": null,
+    "allowGeneratedVideo": null,
+    "providerPreference": null,
+    "rightsConfirmed": false
+  },
+  "motion": {
+    "cameraIntensity": null,
+    "animationIntensity": null,
+    "transitionPreference": null,
+    "avoidEffects": [],
+    "loopEnding": null
+  },
+  "cta": null,
+  "referenceNotes": null,
+  "delivery": {
+    "maxSizeMB": null,
+    "quality": "png",
+    "crf": 18,
+    "preset": "fast",
+    "workers": 2,
+    "seed": 42,
+    "outputFile": null
+  },
+  "acceptDefaultsForUnspecified": false
+}

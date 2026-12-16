@@ -1,0 +1,92 @@
+
+> zaakiyv3rse-video-skill@1.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: demo conforms to schema
+ok 1 - demo conforms to schema
+  ---
+  duration_ms: 2.877035
+  type: 'test'
+  ...
+# Subtest: watermark contract fixed
+ok 2 - watermark contract fixed
+  ---
+  duration_ms: 1.685039
+  type: 'test'
+  ...
+# Subtest: invalid locale rejected
+ok 3 - invalid locale rejected
+  ---
+  duration_ms: 0.594626
+  type: 'test'
+  ...
+# Subtest: scene timeline gap rejected
+ok 4 - scene timeline gap rejected
+  ---
+  duration_ms: 0.494787
+  type: 'test'
+  ...
+# Subtest: unsafe text position rejected
+ok 5 - unsafe text position rejected
+  ---
+  duration_ms: 0.432594
+  type: 'test'
+  ...
+# Subtest: missing media reference rejected
+ok 6 - missing media reference rejected
+  ---
+  duration_ms: 1.220462
+  type: 'test'
+  ...
+# Subtest: unknown executable fields rejected
+ok 7 - unknown executable fields rejected
+  ---
+  duration_ms: 1.241459
+  type: 'test'
+  ...
+# Subtest: asset path traversal rejected
+ok 8 - asset path traversal rejected
+  ---
+  duration_ms: 0.542889
+  type: 'test'
+  ...
+# Subtest: camera interpolation inherits and is seek-independent
+ok 9 - camera interpolation inherits and is seek-independent
+  ---
+  duration_ms: 1.390881
+  type: 'test'
+  ...
+# Subtest: easing endpoints and seeded motion
+ok 10 - easing endpoints and seeded motion
+  ---
+  duration_ms: 0.7517
+  type: 'test'
+  ...
+# Subtest: silent and empty cue mixer never uses amix=inputs=0
+ok 11 - silent and empty cue mixer never uses amix=inputs=0
+  ---
+  duration_ms: 0.68487
+  type: 'test'
+  ...
+# Subtest: audio integration: silence, voice plus looped ducked music and cue
+ok 12 - audio integration: silence, voice plus looped ducked music and cue
+  ---
+  duration_ms: 1642.87372
+  type: 'test'
+  ...
+# Subtest: asset preparation: green, red and luma video keys produce frame sequences
+ok 13 - asset preparation: green, red and luma video keys produce frame sequences
+  ---
+  duration_ms: 578.814767
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2301.253695

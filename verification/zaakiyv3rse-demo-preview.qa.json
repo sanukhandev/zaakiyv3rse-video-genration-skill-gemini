@@ -1,0 +1,30 @@
+{
+  "project": "Motion by design",
+  "locale": "en-US",
+  "workers": 2,
+  "watermark": {
+    "text": "ZaakiyV3RSE",
+    "opacity": "0.3",
+    "left": 43.1875,
+    "bottom": 43.1875
+  },
+  "layoutIssues": [],
+  "contactSheet": "zaakiyv3rse-demo-preview.png",
+  "sampledFrames": [
+    0,
+    16,
+    33,
+    45,
+    49,
+    65,
+    81,
+    98,
+    114,
+    130,
+    135,
+    146,
+    163,
+    179
+  ],
+  "elapsedSeconds": 8.35
+}

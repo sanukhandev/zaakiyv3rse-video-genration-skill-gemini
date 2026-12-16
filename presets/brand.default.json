@@ -1,0 +1,55 @@
+{
+  "name": "ZaakiyV3RSE",
+  "theme": {
+    "background": "#101525",
+    "surface": "#202A40",
+    "text": "#F8FAFC",
+    "muted": "#A9B6CB",
+    "primary": "#52E0C4",
+    "secondary": "#8B9BFF",
+    "accent": "#F5BA74",
+    "glow": "#263B59"
+  },
+  "fonts": {
+    "display": {
+      "family": "Noto Sans"
+    },
+    "body": {
+      "family": "Noto Sans"
+    },
+    "mono": {
+      "family": "monospace"
+    },
+    "fallbacks": [
+      "Noto Sans Malayalam",
+      "Noto Sans Arabic",
+      "sans-serif"
+    ]
+  },
+  "guidelines": {
+    "tone": "Precise, elegant, technical",
+    "visualStyle": "Editorial dark studio, restrained luminous accents",
+    "avoid": [
+      "Clutter",
+      "unverified statistics",
+      "unlicensed assets"
+    ],
+    "safeZone": {
+      "top": 0.1,
+      "bottom": 0.17,
+      "left": 0.09,
+      "right": 0.09
+    },
+    "logoClearSpace": 28,
+    "logoPosition": "none",
+    "logoSize": 100
+  },
+  "watermark": {
+    "text": "ZaakiyV3RSE",
+    "opacity": 0.3,
+    "position": "bottom-left",
+    "color": "#F8FAFC",
+    "fontSize": 28,
+    "margin": 40
+  }
+}

@@ -1,0 +1,2 @@
+# Creative direction
+Translate brief into hook, narrative beats, evidence and payoff. Produce a unique metaphor per idea; use licensed assets only. Choose theme, type scale, platform margins and focal hierarchy before animation. For mixed-language scripts preserve natural technical vocabulary. Storyboard each scene with purpose, narration, start/end and a distinct composition. For user-provided voice, align to actual timestamps; don't invent precision. Use a reference only for design principles, never copy unrelated content. Keep claims supportable.

@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "title": "Motion with intent",
+  "locale": "ml-IN",
+  "profile": "social-hd",
+  "style": "minimal-premium",
+  "scenes": [
+    {
+      "id": "hook",
+      "duration": 2,
+      "title": "Speed മാത്രം പോരാ.",
+      "subtitle": "Build with intent."
+    },
+    {
+      "id": "payoff",
+      "duration": 2,
+      "title": "Experience matters.",
+      "subtitle": "Design for people.",
+      "transition": {
+        "type": "crossfade",
+        "duration": 0.35
+      }
+    }
+  ]
+}

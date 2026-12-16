@@ -1094,13 +1094,22 @@
                 "slide-right",
                 "zoom",
                 "wipe",
-                "camera"
+                "camera",
+                "slide-up",
+                "iris"
               ]
             },
             "duration": {
               "type": "number",
               "minimum": 0,
               "maximum": 5
+            },
+            "placement": {
+              "type": "string",
+              "enum": [
+                "before",
+                "after"
+              ]
             }
           },
           "required": [

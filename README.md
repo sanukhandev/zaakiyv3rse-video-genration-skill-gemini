@@ -50,3 +50,6 @@ The package is a freshly written implementation based on inspected concepts; ori
 
 ## V2 roadmap and watermark
 See [performance-first roadmap](docs/V2-ROADMAP.md). The watermark is an offline Anta SVG, physical bottom-left, fixed opacity 0.1, normalized fontSize default 12 (previously 28). Legacy compositions with opacity 0.3 must migrate to 0.1. Existing verification records are historical; rerun tests and renders before release.
+
+## V2 core (in development)
+Use `node cli.mjs compile examples/compact.json --out examples/compact.generated.json` then validate and render. Compact briefs expand to canonical schema 1.0. Social-HD is the delegated default; draft and ultra profiles are opt-in. New transitions include vertical slide and iris, with optional before/after placement. After handles advance outgoing ambient/implicit video motion while authored element visibility/camera endpoints are held; before handles hold the incoming first pose while the outgoing scene remains live. No claim of arbitrary full timeline overlap. Stage timings and frame metrics appear in QA; summed worker times are not wall time. Run `npm run benchmark -- examples/smoke-ml.json 3` on identical hardware and inputs. No measured speedup is claimed. The double-rAF compositor barrier remains until a safe replacement is verified. TTS/forced alignment remain host-provided.

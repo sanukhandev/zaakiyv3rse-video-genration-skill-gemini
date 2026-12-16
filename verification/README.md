@@ -1,5 +1,7 @@
 # Verification record
 
+Historical V1 evidence: these artifacts predate the Anta 10% watermark and V2 work. They are not certification of the updated renderer.
+
 Executed using Linux, Node 22.16.0, Chromium 144, FFmpeg 7.1.5. The isolated root container required the explicit no-sandbox option; normal local runs should use sandboxed Chrome under an ordinary user.
 
 - 13/13 automated tests passed, including schema constraints, camera/easing, path restrictions, no-cue/silent audio, synthetic narration/music/cue mixing with sidechain, and green/red/luma video key frame preparation.

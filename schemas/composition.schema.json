@@ -345,7 +345,7 @@
               "const": "ZaakiyV3RSE"
             },
             "opacity": {
-              "const": 0.3
+              "const": 0.1
             },
             "position": {
               "const": "bottom-left"
@@ -1094,13 +1094,22 @@
                 "slide-right",
                 "zoom",
                 "wipe",
-                "camera"
+                "camera",
+                "slide-up",
+                "iris"
               ]
             },
             "duration": {
               "type": "number",
               "minimum": 0,
               "maximum": 5
+            },
+            "placement": {
+              "type": "string",
+              "enum": [
+                "before",
+                "after"
+              ]
             }
           },
           "required": [

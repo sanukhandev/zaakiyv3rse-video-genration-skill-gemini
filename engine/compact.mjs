@@ -5,7 +5,7 @@ const styles={'minimal-premium':{background:'solid',enter:'fade',transition:'cro
 function check(o,allowed,label){if(!o||typeof o!=='object'||Array.isArray(o))throw Error(label+' must be object');for(const k of Object.keys(o))if(!allowed.includes(k))throw Error(label+': unknown '+k);}
 export function compileBrief(brief,base,checkFiles=true){
  check(brief,['version','title','locale','profile','style','brand','project','audio','assets','captions','scenes'],'brief');
- if(brief.version!==2)throw Error('compact version must be 2');const profile=profiles[brief.profile||'social-hd'],style=styles[brief.style||'minimal-premium'];if(!profile||!style)throw Error('unknown profile/style');
+ if(brief.version!==2)throw Error('compact version must be 2');const profileName=brief.profile||'social-hd',styleName=brief.style||'minimal-premium';const profile=Object.hasOwn(profiles,profileName)?profiles[profileName]:null,style=Object.hasOwn(styles,styleName)?styles[styleName]:null;if(!profile||!style)throw Error('unknown profile/style');
  if(!Array.isArray(brief.scenes)||!brief.scenes.length||brief.scenes.length>100)throw Error('scenes required (1–100)');
  const brand=structuredClone(brief.brand||brandDefault);let time=0;
  const scenes=brief.scenes.map((s,i)=>{check(s,['id','duration','title','subtitle','narration','asset','transition','elements','background'],'scene');if(typeof s.duration!=='number'||!Number.isFinite(s.duration)||s.duration<.2)throw Error('scene duration >= 0.2s');const d=s.duration,start=time;time+=d;

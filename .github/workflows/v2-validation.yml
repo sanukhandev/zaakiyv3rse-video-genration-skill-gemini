@@ -65,6 +65,10 @@ jobs:
           node --input-type=module -e "import fs from 'node:fs';const b=JSON.parse(fs.readFileSync('examples/compact.json'));b.profile='draft';fs.writeFileSync('examples/ci-brief.json',JSON.stringify(b))"
           node cli.mjs compile examples/ci-brief.json --out examples/ci-composition.json
           node cli.mjs render examples/ci-composition.json --out output/stream.mp4
+      - name: Browser disk versus streaming decoded frame parity
+        env:
+          ZAAKIY_BROWSER_PARITY: '1'
+        run: node --test tests/browser-parity.test.mjs
       - name: Check streaming path and QA
         run: node --input-type=module -e "import fs from 'node:fs';const q=JSON.parse(fs.readFileSync('output/stream.qa.json'));if(q.frameStorage!=='stream'||q.export.mode!=='stream-crf'||q.watermark.opacity!=='0.1'||q.layoutIssues.length)throw Error('stream QA failed')"
       - uses: actions/upload-artifact@v4

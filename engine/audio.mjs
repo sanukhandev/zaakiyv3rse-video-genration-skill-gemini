@@ -10,7 +10,7 @@ export async function validateVoiceover(p,files,duration){
  const a=p.audio;if(!a.voiceover)return {present:false,alignment:'not supplied'};
  const meta=await probe(files.get(a.voiceover));
  const stream=meta.streams.find(s=>s.codec_type==='audio');if(!stream)throw Error(a.voiceover+': no audio stream');
- const d=Number(stream.duration??meta.format.duration);
+ const streamSeconds=Number(stream.duration);const d=Number.isFinite(streamSeconds)&&streamSeconds>0?streamSeconds:Number(meta.format.duration);
  if(!Number.isFinite(d)||d<=0)throw Error('Cannot measure voiceover duration');
  const effective=d/a.voiceSpeed;
  if(effective>duration+.10)throw Error('voiceover exceeds composition duration after speed adjustment; revise timeline or speed');

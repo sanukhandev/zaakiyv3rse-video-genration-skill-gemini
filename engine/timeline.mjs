@@ -1,5 +1,5 @@
 // Shared pure timeline for the capture host and browser. Times remain narration-aligned.
-export function intervalIndex(items,t){let lo=0,hi=items.length-1;while(lo<=hi){const mid=(lo+hi)>>1,s=items[mid];if(t<s.start)hi=mid-1;else if(t>=s.end)lo=mid+1;else return mid;}return -1;}
+export function intervalIndex(items,t){let lo=0,hi=items.length-1;const at=t+1e-9;while(lo<=hi){const mid=(lo+hi)>>1,s=items[mid];if(at<s.start)hi=mid-1;else if(at>=s.end)lo=mid+1;else return mid;}return -1;}
 export function sceneClock(scene,t){const d=scene.end-scene.start;return Math.max(0,Math.min(d-1e-7,t-scene.start));}
 export function framePlan(scenes,t){
  const i=intervalIndex(scenes,t);if(i<0)throw Error('Frame outside scene timeline');
@@ -7,12 +7,12 @@ export function framePlan(scenes,t){
  // motion continuing through its handle. Optional pre-roll uses real outgoing time.
  const current=scenes[i],next=scenes[i+1],incoming=current.transition;
  if(next?.transition?.placement==='before'&&next.transition.type!=='cut'&&next.transition.duration>0&&t>=next.start-next.transition.duration){
-  const tr=next.transition;return {incoming:i+1,outgoing:i,progress:(t-(next.start-tr.duration))/tr.duration,transition:tr,clocks:[{index:i,local:sceneClock(current,t),motionTime:t-current.start},{index:i+1,local:0,motionTime:0}]};
+  const tr=next.transition;return {incoming:i+1,outgoing:i,progress:(t-(next.start-tr.duration))/tr.duration,transition:tr,clocks:[{index:i,local:sceneClock(current,t),motionTime:Math.max(0,t-current.start)},{index:i+1,local:0,motionTime:0}]};
  }
  if(i>0&&incoming&&incoming.type!=='cut'&&incoming.placement!=='before'&&incoming.duration>0&&t<current.start+incoming.duration){
-  return {incoming:i,outgoing:i-1,progress:(t-current.start)/incoming.duration,transition:incoming,clocks:[{index:i-1,local:sceneClock(scenes[i-1],t),motionTime:t-scenes[i-1].start},{index:i,local:sceneClock(current,t),motionTime:t-current.start}]};
+  return {incoming:i,outgoing:i-1,progress:(t-current.start)/incoming.duration,transition:incoming,clocks:[{index:i-1,local:sceneClock(scenes[i-1],t),motionTime:t-scenes[i-1].start},{index:i,local:sceneClock(current,t),motionTime:Math.max(0,t-current.start)}]};
  }
- return {incoming:i,outgoing:-1,progress:1,transition:{type:'cut',duration:0},clocks:[{index:i,local:sceneClock(current,t),motionTime:t-current.start}]};
+ return {incoming:i,outgoing:-1,progress:1,transition:{type:'cut',duration:0},clocks:[{index:i,local:sceneClock(current,t),motionTime:Math.max(0,t-current.start)}]};
 }
 export function mediaFrame(e,local,motionTime,fps,count){const st=e.start||0;const elapsed=e.end===undefined?motionTime-st:Math.min(local,motionTime)-st;const n=Math.max(0,Math.floor(((e.mediaOffset||0)+elapsed)*fps+1e-6));return e.loop?n%count:Math.min(n,count-1);}
 export function transitionState(tr,p){const t=Math.max(0,Math.min(1,p));const u=t*t*(3-2*t);const incoming={},outgoing={};switch(tr.type){

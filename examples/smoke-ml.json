@@ -65,10 +65,10 @@
     },
     "watermark": {
       "text": "ZaakiyV3RSE",
-      "opacity": 0.1,
+      "opacity": 0.3,
       "position": "bottom-left",
       "color": "#F8FAFC",
-      "fontSize": 12,
+      "fontSize": 28,
       "margin": 40
     }
   },

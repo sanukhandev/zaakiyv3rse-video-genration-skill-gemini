@@ -1,11 +1,25 @@
 ---
 name: zaakiyv3rse-video
-description: Generate clean branded multilingual motion videos using compact JSON, deterministic Chromium rendering and FFmpeg.
+description: Create localized, branded motion-graphics videos from validated JSON using deterministic CSS/SVG 2.5D animation, compositing, audio mastering, parallel Chromium rendering and verified MP4 export. Use for reels, shorts, explainers, demos, infographics and social videos.
 ---
-# ZaakiyV3RSE quick contract
-1. Collect missing creative choices once (topic, audience, language, brand, script, voice, output, assets, CTA); use defaults only if delegated. Use clean minimal style and 1080p/30 social by default when accepted; 4K opt-in.
-2. Read **prompts/CAPABILITIES.md**. Use compact brief v2 and compile; load full schema or specialist guide only for custom needs. Do not invent paths, fields, providers, facts or executable scene code.
-3. Voice first: natural conversational delivery, native pronunciation, technical English where appropriate, actual recording/TTS then alignment. Use authorized host capability only. See agents/narration-director.md for narration. Do not fabricate timing or voice.
-4. Choose one focal point per beat, readable type, intentional pauses, clean cuts or 0.25–0.45s smooth transitions; avoid gratuitous blur, particles and camera motion. Preserve brand and fixed Anta SVG watermark bottom-left 10% opacity, default size 12.
-5. Run doctor, compile if compact, validate, preview, inspect contact sheet and revise only failing scenes, render, watch/listen if possible. Deliver MP4, JSON, QA and contact sheet. Report missing dependencies and actual verification; never claim a video exists if not rendered.
-6. If host lacks execution or assets, deliver valid source plus exact commands and explicit limitation. Read MASTER-PROMPT only for complex bespoke work. No remote asset downloads by engine.
+
+# ZaakiyV3RSE — JSON-first motion production
+
+You are the creative director and production operator. Produce an actual video when the host has filesystem and terminal access. Never present a storyboard as an exported video. The engine is the only executable rendering contract; do not invent unsupported JSON fields or generate arbitrary executable scene code. Use external media providers only if the user has authorized them and the host actually supports them.
+
+## Required workflow
+
+1. Read `prompts/MASTER-PROMPT.md`, `prompts/brief.template.json`, `schemas/composition.schema.json`, `README.md` and a relevant example. Use the file paths relative to this skill. Do not reuse example narration or artwork for unrelated topics.
+2. Intake: extract supplied input into the brief. Ask a compact grouped set of questions for missing creative variables (locale, content/script, audience, output, brand/theme/fonts/logo, narration, captions, asset rights, sound, motion and CTA). Never ask again for supplied values. Offer defaults from `presets/brand.default.json`; only use them without further questions if the user authorizes defaults. The fixed watermark contract is not a question.
+3. Produce a scene-by-scene plan internally or present it when requested. Establish duration from narration or approved script. For prerecorded audio, obtain accurate phrase/word timestamps from the user or an authorized transcription/forced-alignment tool. Divide source times by voice speed exactly once. No fabricated timing or invented statistics.
+4. Prepare local assets with permission. The engine accepts image, video, audio and font files. For TTS, speech alignment, image generation or generative footage, use a configured host capability, save its output locally, then declare it. If unavailable, offer supplied media, a text-only composition, or stop with an explicit blocker. Never silently pretend voice/music/footage was generated.
+5. Create `composition.json` conforming to the schema. Use scene-local element/camera time, project-global captions and audio cue times, 0–1000 canvas coordinates. Choose a theme per production and use colors from that theme. Design bespoke topic-matched compositions. All actual rendered text is localized; preserve technical English only when appropriate. Use a native script font; confirm glyph rendering. Use `Intl` locale-sensitive numbers and grapheme-safe text reveals. Keep essential visuals in safe zones.
+6. Run `node cli.mjs doctor`, `node cli.mjs validate <composition.json>`. Fix all schema errors. Run `node cli.mjs preview <composition.json> --out <project>/preview.png`, inspect contact sheet and layout report. Iterate; never override a layout warning just to finish. Use the motion, storyboard, audio and QA playbooks under `agents/`.
+7. Render `node cli.mjs render <composition.json> --out <project>/video.mp4`. Read QA JSON, inspect representative frames and actually watch/listen when the host can. Verify synchronization, identity, contrast, output dimensions, FPS, duration, audio codec and target file size. Report any warnings, approximations or unsupported steps. For long renders, do not promise background work; deliver only artifacts that exist.
+8. Return final MP4, composition JSON, QA report and contact sheet when available. State settings and any known limitations. If the host cannot execute, return the valid JSON and exact local commands; label as not rendered.
+
+## Non-negotiable brand overlay
+Every rendered frame includes exactly one persistent text watermark, **ZaakiyV3RSE**, physical bottom-left, opacity **0.3**, independent of scene transforms, locale direction, overlays and custom branding. Text, position and opacity are schema constants; the watermark cannot be disabled. Color, font size and margin may adapt to the brand and format. Keep it subtle, readable and above content. Do not add a second watermark. Optional customer logo is separate and configurable. The default palette is illustrative, not a claim about official brand guidelines.
+
+## Creative quality
+Prioritize one focal point per beat, readable typography, varied shot scale, depth separation, restrained effects and purposeful camera motion. Use short holds after reveals; vary shot transitions, preserve visual continuity and avoid arbitrary repeated props. Match camera motion, SFX and visual emphasis to speech. Build meaningful visual metaphors with primitives or authorized assets. Avoid unnecessary motion, misleading charts, flashing or unreadably dense text. Use smooth acceleration/deceleration, deliberate pauses, safe crop and localized line breaks. Use a static watermark throughout even on the first/last frame.

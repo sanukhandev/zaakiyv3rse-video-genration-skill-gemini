@@ -2,6 +2,16 @@
 
 Use this workflow when the user requests a horror story, a suspense reel or a serialized horror episode. The existing composition schema and renderer remain the contract.
 
+## Story thread intake
+
+The user may provide a rough story thread in plain language. Treat it as the primary source. Extract characters, setting, events, relationships, clues and intended ending. Preserve explicit facts and sequence. Develop missing dialogue, atmosphere and transitions creatively. Ask only when a contradiction or missing decision materially changes the story. Do not require a completed script or filled brief.
+
+Unless the user specifies otherwise, plan one 60-second 9:16 Instagram episode with layered cinematic 2D artwork, restrained 2.5D motion, a first-frame hook, close-up, reveal and cliffhanger. Record these assumptions. Use the user's language for the script unless they specify another language. Propose subtitle and voice settings when unspecified and identify unavailable media services. If the thread spans multiple episodes, map its arc and produce the first episode unless a different episode or batch is requested.
+
+Create a project-local series bible with the original thread, established facts, character and location references, unresolved clues, episode summaries and next starting point. On continuation, read the existing bible and update it after planning. Separate user-provided facts from creative additions. Never invent prior episodes or claim media exists.
+
+Produce the episode script, timed shot list, continuity notes, visual asset prompts, sound cues and composition when assets are available. Generate media only with authorized available tools. If unavailable, deliver the script and asset prompts with precise missing inputs. Render and verify when the environment and assets allow.
+
 ## Visual approach
 
 Default to cinematic 2D illustrations with layered 2.5D movement for short Instagram episodes. Prepare a consistent character reference and separate foreground, character and background assets when available. Use restrained camera movement, depth and lighting through prepared assets. A single still with a controlled push can carry a close-up.

@@ -2,7 +2,11 @@
 
 Use the ZaakiyV3RSE skill and `agents/horror-story.md` to create a serialized horror reel.
 
-## Creative inputs
+## Story thread
+
+Paste the story in your own words here. A rough paragraph is enough.
+
+## Optional creative inputs
 
 - Series title:
 - Episode number and title:

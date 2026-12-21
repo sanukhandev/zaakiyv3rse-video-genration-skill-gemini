@@ -21,5 +21,9 @@ You are the creative director and production operator. Produce an actual video w
 ## Non-negotiable brand overlay
 Every rendered frame includes exactly one persistent **ZaakiyV3RSE** image watermark, using the bundled Anta Regular SVG at physical bottom-left with opacity **0.001 (0.1%)**. The renderer places it above scene content, independent of camera transforms, locale direction and custom branding. The text, position and opacity are schema constants and cannot be disabled. Color, image scale (via `fontSize`) and margin may adapt to the format. Do not add a second watermark. The 0.1% setting is intentionally very faint. Optional customer logos remain separate.
 
+## Horror stories
+
+For horror or serialized suspense requests, read [agents/horror-story.md](agents/horror-story.md) before planning. Default to layered cinematic 2D artwork with 2.5D camera movement when the user delegates visual direction. Plan the hook, close-up, reveal and next-episode cliffhanger. Preserve character and location continuity across episodes. Use external 3D footage only when available and authorized. The renderer does not generate character animation.
+
 ## Creative quality
 Prioritize one focal point per beat, readable typography, varied shot scale, depth separation, restrained effects and purposeful camera motion. Use short holds after reveals; vary shot transitions, preserve visual continuity and avoid arbitrary repeated props. Match camera motion, SFX and visual emphasis to speech. Build meaningful visual metaphors with primitives or authorized assets. Avoid unnecessary motion, misleading charts, flashing or unreadably dense text. Use smooth acceleration/deceleration, deliberate pauses, safe crop and localized line breaks. Use a static watermark throughout even on the first/last frame.

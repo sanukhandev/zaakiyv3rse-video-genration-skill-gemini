@@ -6,7 +6,7 @@ Use this workflow when the user requests a horror story, a suspense reel or a se
 
 The user may provide a rough story thread in plain language. Treat it as the primary source. Extract characters, setting, events, relationships, clues and intended ending. Preserve explicit facts and sequence. Develop missing dialogue, atmosphere and transitions creatively. Ask only when a contradiction or missing decision materially changes the story. Do not require a completed script or filled brief.
 
-Unless the user specifies otherwise, plan one 60-second 9:16 Instagram episode with layered cinematic 2D artwork, restrained 2.5D motion, a first-frame hook, close-up, reveal and cliffhanger. Record these assumptions. Use the user's language for the script unless they specify another language. Propose subtitle and voice settings when unspecified and identify unavailable media services. If the thread spans multiple episodes, map its arc and produce the first episode unless a different episode or batch is requested.
+Unless the user specifies otherwise, plan one 25–30 second 9:16 photorealistic cinematic Instagram episode. Read `agents/cinematic-horror.md` for shot planning, asset preparation and repair checks. Add a 4–5 second spoken CTA when requested. Use illustrated 2.5D movement when requested or as a clearly labeled fallback. Record these assumptions. Use the user's language for the script unless they specify another language. Propose subtitle and voice settings when unspecified and identify unavailable media services. If the thread spans multiple episodes, map its arc and produce the first episode unless a different episode or batch is requested.
 
 Create a project-local series bible with the original thread, established facts, character and location references, unresolved clues, episode summaries and next starting point. On continuation, read the existing bible and update it after planning. Separate user-provided facts from creative additions. Never invent prior episodes or claim media exists.
 
@@ -14,7 +14,7 @@ Produce the episode script, timed shot list, continuity notes, visual asset prom
 
 ## Visual approach
 
-Default to cinematic 2D illustrations with layered 2.5D movement for short Instagram episodes. Prepare a consistent character reference and separate foreground, character and background assets when available. Use restrained camera movement, depth and lighting through prepared assets. A single still with a controlled push can carry a close-up.
+Default to photorealistic cinematic footage with authorized source assets when available. Use cinematic 2D illustrations with layered 2.5D movement when requested or as a labeled fallback. Prepare a consistent character reference and separate foreground, character and background assets when available. Use restrained camera movement, depth and lighting through prepared assets. A single still with a controlled push can carry a close-up.
 
 Choose rendered 3D character footage when the story requires sustained physical acting, camera orbits or complex interactions and an authorized external provider or supplied footage is available. The compositor cannot generate 3D character animation or relight footage. Avoid claiming that a flat image is a 3D model.
 
@@ -22,7 +22,7 @@ Define a continuity sheet for character appearance, wardrobe, expressions, locat
 
 ## Episode structure
 
-For a 60-second vertical reel, use the following starting rhythm and adjust to the script.
+For a 60-second vertical reel, use the following starting rhythm and adjust to the script. For shorter episodes use the timeline in `agents/cinematic-horror.md`.
 
 | Time | Beat | Direction |
 | --- | --- | --- |

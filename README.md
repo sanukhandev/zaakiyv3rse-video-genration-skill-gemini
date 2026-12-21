@@ -43,7 +43,7 @@ Asset paths must stay under the composition directory, including symlink resolut
 
 ## Horror story mode
 
-For serialized Instagram horror reels, provide a story thread in plain language. The skill develops the episode script, shot list and visual prompts, and maintains a project-local series bible for continuations. By default it plans one 60-second vertical episode. For the workflow, follow [the horror story workflow](agents/horror-story.md). The recommended starting style is layered 2D illustration with 2.5D movement. Complex 3D character footage requires an external source. Horror mode uses the existing composition schema and rendering commands.
+For serialized Instagram horror reels, provide a story thread in plain language. The skill develops the episode script, shot list and visual prompts, and maintains a project-local series bible for continuations. By default it plans one 25–30 second photorealistic vertical episode. See [cinematic horror production](agents/cinematic-horror.md) for shot prompts, sound, continuity and repair checks. For the workflow, follow [the horror story workflow](agents/horror-story.md). The recommended starting style is layered 2D illustration with 2.5D movement. Complex 3D character footage requires an external source. Horror mode uses the existing composition schema and rendering commands.
 
 ## Export & QA
 

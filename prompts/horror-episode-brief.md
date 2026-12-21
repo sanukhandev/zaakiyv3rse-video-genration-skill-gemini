@@ -16,13 +16,13 @@ Paste the story in your own words here. A rough paragraph is enough.
 - Horror type and audience:
 - Language, voice and subtitle language:
 - Duration and aspect ratio:
-- Visual style: photorealistic cinematic footage by default, or requested 2D/2.5D or 3D footage
+- Visual style: original illustrated 2D folklore by default, or requested photorealistic/3D footage
 - Available assets and rights:
 - Narration and sound sources:
 - Ending question for the next episode:
 - Brand and delivery settings:
 
-Read `agents/cinematic-horror.md` for camera, lighting, sound and shot repair direction. Use a first-frame hook, escalating clues, a close-up, a reveal and a cliffhanger. Produce a shot list and continuity notes. Use actual authorized assets and valid schema fields. If rendering is available, validate, render and inspect the output. Clearly identify any missing media.
+Read `agents/illustrated-folklore.md` for illustrated references, layered artwork and narration. For photorealistic work read `agents/cinematic-horror.md`. Use a first-frame hook, escalating clues, a close-up, a reveal and a cliffhanger. Produce a shot list and continuity notes. Use actual authorized assets and valid schema fields. If rendering is available, validate, render and inspect the output. Clearly identify any missing media.
 
 ## Example concept
 

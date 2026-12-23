@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {characterPose,characterFrame,characterOffset,characterPoseNames,drawCharacter,drumArmAngles} from '../engine/character.mjs';
+import {characterPose,characterFrame,characterOffset,characterPoseNames,drawCharacter} from '../engine/character.mjs';
 import {validate} from '../engine/schema.mjs';
-const example=JSON.parse(fs.readFileSync(new URL('../examples/folklore-character.json',import.meta.url)));
+const example=JSON.parse(fs.readFileSync(new URL('../examples/character-motion.json',import.meta.url)));
 const base=new URL('../examples/',import.meta.url).pathname;
-const character=p=>p.scenes[0].elements[1];
+const character=p=>p.scenes[0].elements[0];
 test('character demo validates and requires a typed rig',()=>{
  assert.equal(validate(structuredClone(example),base).scenes.length,1);
  const p=structuredClone(example);delete character(p).character;assert.throws(()=>validate(p,base),/character configuration required/);
@@ -26,7 +26,7 @@ test('pose and travel interpolation are deterministic at arbitrary seeks',()=>{
 test('every pose updates an articulated SVG without invalid transforms',()=>{
  const nodes=[];
  const make=(tag,attrs,parent)=>{const n={tag,attrs:{...attrs},children:[],setAttribute(k,v){this.attrs[k]=v;}};nodes.push(n);parent?.children.push(n);return n;};
- const root=make('root',{});const update=drawCharacter(root,{uid:'test',variant:'elder',prop:'drum',facing:'left'},make);
+ const root=make('root',{});const update=drawCharacter(root,{uid:'test',variant:'elder',facing:'left'},make);
  for(const pose of characterPoseNames){update(characterFrame([{at:0,pose}],.5));assert.doesNotMatch(JSON.stringify(nodes.map(n=>n.attrs)),/NaN|undefined/);}
  assert.ok(nodes.filter(n=>n.tag==='g').length>=12);
 });
@@ -37,9 +37,26 @@ test('renderer browser bundle parses with the character module',async()=>{
  assert.doesNotThrow(()=>new Script('(async()=>{'+bundle+'\n})()'));
 });
 
-test('drum strike reaches the drum with the opposite hand',()=>{
- const pose=characterPose([{at:0,pose:'strike-drum'}],0),hit=drumArmAngles(pose.upper,pose.fore),r=Math.PI/180;
- const end=(x,y,a,b)=>[x-44*Math.sin(a*r)-51*Math.sin((a+b)*r),y+44*Math.cos(a*r)+51*Math.cos((a+b)*r)];
- const drum=end(26,-81,pose.upper,pose.fore),hand=end(-27,-81,hit.upper,hit.fore);
- assert.ok(Math.hypot(drum[0]-hand[0],drum[1]-hand[1])<1e-6);
+import {resolveCues} from '../engine/sound-events.mjs';
+import {moodIntensity} from '../engine/audio.mjs';
+test('sound follows scene, element and event times with offset',()=>{
+ const p=structuredClone(example);p.scenes[0].start=10;character(p).start=.5;p.audio.cues[0].offset=-.1;
+ assert.equal(resolveCues(p)[0].at,13.8);
+ character(p).character.events[0].at=4;
+ assert.equal(resolveCues(p)[0].at,14.4);
+});
+test('bad sync references and duplicate markers are rejected',()=>{
+ const p=structuredClone(example);p.audio.cues[0].sync.event='missing';assert.throws(()=>validate(p,base),/unknown sound sync event/);
+ const q=structuredClone(example);character(q).character.events.push({...character(q).character.events[0]});assert.throws(()=>validate(q,base),/duplicate character event/);
+ const r=structuredClone(example);r.audio.cues[0].at=1;assert.throws(()=>validate(r,base),/exactly one/);
+});
+test('custom joints and mood intensity interpolate',()=>{
+ const keys=[{at:0,pose:'custom',joints:{upper:-90}},{at:2,pose:'custom',joints:{upper:0}}];
+ assert.equal(characterPose(keys,1).upper,-45);
+ assert.equal(moodIntensity({intensity:.1,curve:[{at:0,intensity:0},{at:2,intensity:1}]},1),.5);
+});
+test('facial expressions interpolate independently of pose',()=>{
+ const keys=[{at:0,pose:'rest',expression:'neutral'},{at:2,pose:'rest',expression:'surprise'}];
+ assert.equal(characterPose(keys,1).eyeOpen,1.15);
+ assert.equal(characterPose(keys,1).mouthOpen,.5);
 });

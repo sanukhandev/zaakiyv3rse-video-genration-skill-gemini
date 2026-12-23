@@ -53,4 +53,4 @@ Use camera keys for restrained pushes, cuts for shocks and short fades for scene
 
 ## Character animation
 
-For horror reels with acting, follow [the character animation guide](character-animation.md). Use the built-in articulated SVG rig for supported stylized poses and timed travel. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.
+For horror reels with acting, follow [the character animation guide](character-animation.md). Use the built-in articulated SVG rig for reusable poses, custom joint timelines and timed travel. Synchronize sound with character event markers and use mood presets for atmospheric mixing. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.

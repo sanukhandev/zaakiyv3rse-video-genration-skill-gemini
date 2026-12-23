@@ -43,7 +43,7 @@ Asset paths must stay under the composition directory, including symlink resolut
 
 ## Horror story mode
 
-For serialized Instagram horror reels, provide a story thread in plain language. The skill develops the episode script, shot list and visual prompts, and maintains a project-local series bible for continuations. By default it plans an original illustrated 2D folklore reel. See [illustrated folklore](agents/illustrated-folklore.md) for reference-style pacing, layered art and narration, [cinematic horror](agents/cinematic-horror.md) for photorealistic direction and [the horror story workflow](agents/horror-story.md) for continuity. Complex character animation requires external assets. Horror mode uses the existing composition schema and rendering commands.
+For serialized Instagram horror reels, provide a story thread in plain language. The skill develops the episode script, shot list and visual prompts, and maintains a project-local series bible for continuations. By default it plans an original illustrated 2D folklore reel. See [illustrated folklore](agents/illustrated-folklore.md) for reference-style pacing, layered art and narration, [cinematic horror](agents/cinematic-horror.md) for photorealistic direction and [the horror story workflow](agents/horror-story.md) for continuity. The built-in rig generates stylized character motion. Complex 3D acting requires external footage. Horror mode uses the existing composition schema and rendering commands.
 
 ## Export & QA
 
@@ -54,4 +54,4 @@ The package is a freshly written implementation based on inspected concepts; ori
 
 ## Character animation
 
-For horror reels with acting, follow [the character animation guide](agents/character-animation.md). Use the built-in articulated SVG rig for supported stylized poses and timed travel. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.
+For horror reels with acting, follow [the character animation guide](agents/character-animation.md). Use the built-in articulated SVG rig for reusable poses, custom joint timelines and timed travel. Synchronize sound with character event markers and use mood presets for atmospheric mixing. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.

@@ -1,50 +1,21 @@
-# Character animation for horror reels
+# Character animation and sound
 
-Use the reference for its visual language and timing. The supplied example shows a stylized, shaded folklore figure in a night village, with a drum, walking, a pause at a window, gestures and close-up reactions. Create original designs and dialogue. Record reference observations and any creative additions in the series bible.
+Use the reference for general motion quality, framing, timing and sound design. Create original characters and stories. No particular reference object, costume or plot is required.
 
-## Choose the production method
+## Generate character motion
 
-- Use the built-in SVG cutout rig for reproducible walking cycles, listening, pointing, head turns, raised hands, speech motion, recoil and crouching. It renders shaded 2D artwork with articulated joints. Its default character is a stylized human, and it cannot reproduce a specific 3D character or perform arbitrary actions.
-- For sustained 3D acting, realistic cloth, hand-object contact, complex turns or a close match to the reference's shaded 3D look, request authorized generated or supplied video clips. The host must actually provide a suitable generation capability. If unavailable, deliver shot prompts and identify the missing clips. The renderer composites footage and cannot generate 3D meshes or relight clips.
-- Combine methods only when the visual styles match. Avoid switching a character's identity or rendering style between shots.
+The renderer generates a shaded, articulated 2D SVG character from a palette and a timeline. Use the character element in the composition schema. Choose adult or elder, facing, hair style and a consistent seed. Key times are seconds relative to the element start. Pose keys interpolate joint angles. Optional x/y offsets use scene coordinates from 0 to 1000 and inherit their previous values. Keep moving bounds visible.
 
-## Built-in rig
+Available poses are rest, walk, listen, look-left, look-right, raise-hand, point, speak, recoil, crouch and custom. For original actions use custom with joint overrides. Head, body and limb rotations are degrees, yaw is -1 to 1, gait and talk are 0 to 1, and drop is a rig-unit vertical offset. The custom pose starts from rest. Each key is independent, so specify all desired overrides at that key. Walk adds a procedural gait, speak adds approximate mouth motion, and blinking is deterministic. Speech motion is not phoneme-aligned. Set an optional expression on each key using neutral, fear, surprise, anger or sadness. Facial changes interpolate with the pose. Use multiple custom keys for anticipation, action and recovery. Review intersections and foot sliding.
 
-Add a `character` element with a `character` object. Set `variant` to `adult` or `elder`, `facing` to `left` or `right`, and optionally `prop` to `drum`. Set palette colors for skin, hair, cloth, accent and trim. Use the same palette and seed across shots. The rig has a fixed facing direction per element.
+For complex 3D acting, realistic hands, prop contact or cloth simulation, use authorized generated or supplied clips when the host supports them. The built-in rig cannot synthesize arbitrary 3D footage. Specify the character reference, starting pose, visible action, ending pose, camera and lighting in each generation prompt. Inspect actual clips for identity drift and continuity. Report missing generation capabilities.
 
-```json
-{
-  "id": "drummer",
-  "type": "character",
-  "x": 90, "y": 230, "width": 550, "height": 650,
-  "character": {
-    "variant": "elder",
-    "facing": "right",
-    "prop": "drum",
-    "seed": 2,
-    "palette": {
-      "skin": "#b87b50", "hair": "#d5cfbf", "cloth": "#293649",
-      "accent": "#aa4736", "trim": "#d7aa50"
-    },
-    "keys": [
-      {"at": 0, "pose": "walk", "x": 0},
-      {"at": 1.5, "pose": "walk", "x": 180},
-      {"at": 2, "pose": "rest"},
-      {"at": 2.7, "pose": "listen"},
-      {"at": 3.5, "pose": "recoil"}
-    ]
-  }
-}
-```
+## Synchronize sound
 
-Keys use seconds relative to the element's start. They must be strictly increasing and within the element lifetime. Optional x/y offsets are in scene coordinates on the 0–1000 axes and inherit their last value. The renderer eases between offsets and poses. Keep the moving bounds in frame, or mark an intentionally cropped element decorative and review it visually. The `walk` pose cycles limbs while active. Use `speak` for approximate mouth motion, which is not phoneme-aligned. Blinks are deterministic. Pose names are rest, walk, listen, look-left, look-right, raise-hand, point, strike-drum, speak, recoil and crouch. Head turns and prop contact are stylized approximations. Check each shot for intersections. Use a separate shot or supplied footage for precise contact.
+Add named events to a character with element-local times. Each audio cue can specify either a global at time or a sync reference containing scene, element and event IDs. Optional offset shifts a synced cue in seconds. Set pan from -1 to 1 and gain for the sound's position and level. Mark the visible contact or gesture time explicitly. Moving the marker moves the sound. Mark footsteps, cloth, contact, breath and other actions as appropriate. The system does not detect contacts automatically.
 
-Run `node cli.mjs validate examples/folklore-character.json` and `node cli.mjs render examples/folklore-character.json --out output/folklore-character.mp4`. The example contains original village artwork and a six-second acting sequence.
+## Mix atmosphere
 
-## Shot planning and generation
+Set audio.mood to a preset and intensity from 0 to 1. Presets are neutral, suspense, dread, eerie and melancholy. Presets shape the tone of music, ambience and effects, with short room reflections on ambience and effects. Dialogue stays dry. An optional intensity curve changes ambience gain over time and samples the effect intensity at each cue. Supply licensed ambience through audio.ambience or enable ambienceSynth for a deterministic procedural drone and noise bed. Set ambienceGain to control the level. The synth requires a non-neutral mood. Music and ambience share voice ducking when enabled. Review peaks, dialogue clarity and actual audio timing after export.
 
-For each shot record character reference, location and light direction, framing, duration, start pose, one visible action, end pose, prop contact, camera movement, sound cue and continuity to the next shot. Establish the village in a wide shot, cut to a gesture or object, then use a close-up for the reaction. Leave a readable pause before the reveal. Use natural Tamil dialogue and timed subtitles when requested.
-
-When a host can generate footage, request short shots with the same authorized character and location references. Specify full-body or close-up framing, movement over time, consistent costume, camera and light. Ask for stable anatomy and consistent hands and props. Inspect the first, middle and last frames and play the clip. Reject identity drift, sliding feet, floating props or a reveal that never occurs. Regenerate the failed shot only. Add captions separately and align them to the actual recording.
-
-For a drum scene, show the hand approach, visible contact and release, then align the drum sound to contact. The built-in drum pose is an approximation. Use externally animated footage when the contact needs to be exact.
+See examples/character-motion.json for a reusable motion and synchronized sound example. Run node cli.mjs validate examples/character-motion.json and render using the standard CLI. The example uses an original synthetic effect.

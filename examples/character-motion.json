@@ -1,10 +1,10 @@
 {
   "version": "1.0",
   "project": {
-    "title": "Folklore character acting demo",
+    "title": "Character motion and sound synchronization",
     "locale": "en-US",
     "direction": "auto",
-    "duration": 6,
+    "duration": 5,
     "fps": 24,
     "width": 540,
     "height": 960,
@@ -24,9 +24,9 @@
       "surface": "#263C4C",
       "text": "#F8FAFC",
       "muted": "#A9B6CB",
-      "primary": "#D3AA60",
+      "primary": "#52E0C4",
       "secondary": "#8B9BFF",
-      "accent": "#B45238",
+      "accent": "#F5BA74",
       "glow": "#456678"
     },
     "fonts": {
@@ -74,10 +74,10 @@
   },
   "assets": [
     {
-      "id": "village",
-      "path": "folklore/village-night.svg",
-      "kind": "image",
-      "license": "Original artwork for this project, MIT"
+      "id": "hit",
+      "path": "character-demo/impact.wav",
+      "kind": "audio",
+      "license": "Original synthetic SFX, MIT"
     }
   ],
   "audio": {
@@ -89,42 +89,62 @@
     "truePeak": -1.5,
     "lra": 9,
     "bitrateKbps": 192,
-    "cues": []
+    "cues": [
+      {
+        "asset": "hit",
+        "sync": {
+          "scene": "motion",
+          "element": "actor",
+          "event": "gesture"
+        },
+        "duration": 0.5,
+        "gain": 0.35,
+        "pan": 0.3
+      }
+    ],
+    "mood": {
+      "preset": "suspense",
+      "intensity": 0.6,
+      "curve": [
+        {
+          "at": 0,
+          "intensity": 0.2
+        },
+        {
+          "at": 3.4,
+          "intensity": 0.9
+        },
+        {
+          "at": 5,
+          "intensity": 0.3
+        }
+      ]
+    },
+    "ambienceSynth": true,
+    "ambienceGain": 0.25
   },
   "scenes": [
     {
-      "id": "night",
+      "id": "motion",
       "start": 0,
-      "end": 6,
-      "background": "solid",
+      "end": 5,
+      "background": "radial",
       "elements": [
         {
-          "id": "village",
-          "type": "image",
-          "asset": "village",
-          "x": 0,
-          "y": 0,
-          "width": 1000,
-          "height": 1000,
-          "fit": "cover",
-          "decorative": true
-        },
-        {
-          "id": "elder",
+          "id": "actor",
           "type": "character",
-          "x": 0,
-          "y": 270,
-          "width": 590,
-          "height": 640,
+          "x": 140,
+          "y": 200,
+          "width": 570,
+          "height": 680,
           "decorative": true,
           "character": {
-            "variant": "elder",
+            "variant": "adult",
             "facing": "right",
-            "prop": "drum",
-            "seed": 2,
+            "seed": 4,
             "palette": {
               "skin": "#b87b50",
-              "hair": "#d5cfbf",
+              "hair": "#48342d",
               "cloth": "#293649",
               "accent": "#aa4736",
               "trim": "#d7aa50"
@@ -136,38 +156,47 @@
                 "x": 0
               },
               {
-                "at": 2,
+                "at": 1.5,
                 "pose": "walk",
-                "x": 330
+                "x": 160
               },
               {
-                "at": 2.5,
-                "pose": "rest",
-                "x": 330
+                "at": 2,
+                "pose": "rest"
               },
               {
-                "at": 3.1,
-                "pose": "look-left"
+                "at": 2.8,
+                "pose": "look-right",
+                "expression": "fear"
               },
               {
-                "at": 3.8,
-                "pose": "listen"
+                "at": 3.4,
+                "pose": "custom",
+                "joints": {
+                  "upper": -90,
+                  "fore": 0,
+                  "body": 5
+                }
+              },
+              {
+                "at": 3.6,
+                "pose": "recoil",
+                "expression": "surprise"
               },
               {
                 "at": 4.5,
-                "pose": "strike-drum"
+                "pose": "speak"
               },
               {
-                "at": 4.9,
+                "at": 5,
                 "pose": "rest"
-              },
+              }
+            ],
+            "events": [
               {
-                "at": 5.5,
-                "pose": "recoil"
-              },
-              {
-                "at": 6,
-                "pose": "rest"
+                "id": "gesture",
+                "at": 3.4,
+                "kind": "gesture"
               }
             ]
           }

@@ -14,9 +14,11 @@ Produce the episode script, timed shot list, continuity notes, visual asset prom
 
 ## Visual approach
 
-Default to original illustrated folklore artwork with layered 2D movement. Follow `agents/illustrated-folklore.md`. Use photorealistic or 3D footage when requested and available. Prepare consistent character poses, backgrounds and props. Use the built-in articulated SVG rig for supported acting poses and timed travel. External animation is needed for complex acting.
+Default to painted 2D folklore horror using agents/illustrated-folklore.md. Preserve supplied reel artwork, story facts, character designs, locations and scene order. Match the reference's brushwork, ink contours, warm practical lighting, indigo shadows and textured backgrounds. Cinematic framing and sound remain part of the 2D style.
 
-Choose rendered 3D character footage when the story requires sustained physical acting, camera orbits or complex interactions and an authorized external provider or supplied footage is available. The compositor cannot generate 3D character animation or relight footage. Avoid claiming that a flat image is a 3D model.
+Use layered artwork and articulated character keys for supported acting. Request matching authorized 2D animation clips for complex actions. Inspect actual motion, hand contact and foot placement. A flat image with a camera zoom cannot perform an action. Use photorealistic or 3D footage only when the user requests that style.
+
+For a full-season single watch, plan one continuous master. Keep complete dialogue and reveals, remove repeated follow/comment cards when appropriate, and honor the runtime limit. Review every boundary and maintain a continuous sound bed. Original flattened reels can be recut and mixed; new character acting needs separate layers or replacement animation.
 
 Define a continuity sheet for character appearance, wardrobe, expressions, location layout, light direction, palette and recurring objects. Reuse references across shots and episodes. Inspect generated assets for changes before rendering.
 

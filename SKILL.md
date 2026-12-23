@@ -23,7 +23,11 @@ Every rendered frame includes exactly one persistent **ZaakiyV3RSE** image water
 
 ## Horror stories
 
-For horror or serialized suspense requests, read [agents/horror-story.md](agents/horror-story.md). For the user's illustrated Tamil folklore references, also read [agents/illustrated-folklore.md](agents/illustrated-folklore.md). Default to original layered 2D illustrations, expressive poses and timed narration when direction is delegated. Match the reference's longer episode pacing when requested. For photorealistic work read [agents/cinematic-horror.md](agents/cinematic-horror.md). Preserve character and location continuity. Use the articulated SVG character rig for supported poses and timed travel.
+Default to the painted 2D South Indian folklore horror style in [agents/illustrated-folklore.md](agents/illustrated-folklore.md). Follow [agents/horror-story.md](agents/horror-story.md) for story continuity. User-provided original reels and explicit style choices take priority. Preserve the actual story, character designs, locations and event order.
+
+Use layered painted artwork, expressive character acting, restrained cinematic framing and synchronized atmospheric sound. For a full-season request, deliver one continuous master within the requested duration. Remove repeated social-media endings when appropriate and retain complete dialogue and reveals. Read [agents/character-animation.md](agents/character-animation.md) and [agents/audio-designer.md](agents/audio-designer.md).
+
+Use [agents/cinematic-horror.md](agents/cinematic-horror.md) for explicitly requested photorealistic work. The word cinematic can also describe 2D framing, pacing and sound.
 
 ## Creative quality
 Prioritize one focal point per beat, readable typography, varied shot scale, depth separation, restrained effects and purposeful camera motion. Use short holds after reveals; vary shot transitions, preserve visual continuity and avoid arbitrary repeated props. Match camera motion, SFX and visual emphasis to speech. Build meaningful visual metaphors with primitives or authorized assets. Avoid unnecessary motion, misleading charts, flashing or unreadably dense text. Use smooth acceleration/deceleration, deliberate pauses, safe crop and localized line breaks. Use a static watermark throughout even on the first/last frame.

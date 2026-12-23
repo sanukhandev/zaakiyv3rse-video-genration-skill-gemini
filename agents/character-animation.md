@@ -19,3 +19,7 @@ Add named events to a character with element-local times. Each audio cue can spe
 Set audio.mood to a preset and intensity from 0 to 1. Presets are neutral, suspense, dread, eerie and melancholy. Presets shape the tone of music, ambience and effects, with short room reflections on ambience and effects. Dialogue stays dry. An optional intensity curve changes ambience gain over time and samples the effect intensity at each cue. Supply licensed ambience through audio.ambience or enable ambienceSynth for a deterministic procedural drone and noise bed. Set ambienceGain to control the level. The synth requires a non-neutral mood. Music and ambience share voice ducking when enabled. Review peaks, dialogue clarity and actual audio timing after export.
 
 See examples/character-motion.json for a reusable motion and synchronized sound example. Run node cli.mjs validate examples/character-motion.json and render using the standard CLI. The example uses an original synthetic effect.
+
+## Painted folklore continuity
+
+Match the supplied original 2D artwork and maintain its linework, palette and proportions. Use the SVG rig only where its appearance fits. Complex acting needs matching layered artwork or authorized 2D animation clips. Inspect anticipation, action, recovery and contact in playback. Preserve the original reel's style when editing flattened video.

@@ -1,10 +1,10 @@
 # Cinematic horror production
 
-Use with `agents/horror-story.md` for photorealistic serialized horror reels. This is creative direction for the host agent. The compositor accepts local assets and validated JSON. It cannot generate realistic footage or perform facial acting itself.
+Use with `agents/horror-story.md` when the user explicitly requests photorealistic serialized horror reels. The default style is painted 2D folklore in `agents/illustrated-folklore.md`. Cinematic sound and framing also apply to 2D animation. This is creative direction for the host agent. The compositor accepts local assets and validated JSON. It cannot generate realistic footage or perform facial acting itself.
 
 ## Creative defaults
 
-When the user delegates direction, plan one 25–30 second 9:16 story episode, plus up to 5 seconds for a spoken follow/comment ending if requested. Use photorealistic cinematic footage, natural acting, a restrained palette and original story-specific compositions. Use 2D/2.5D illustration when requested or explicitly chosen as a fallback. Record defaults and preserve any supplied script, timing, language and visual style.
+When the user delegates direction, plan one 25–30 second 9:16 story episode, plus up to 5 seconds for a spoken follow/comment ending if requested. Use photorealistic cinematic footage, natural acting, a restrained palette and original story-specific compositions. Use this photorealistic direction only when requested. Record defaults and preserve any supplied script, timing, language and visual style.
 
 Use references as inspiration for pacing, framing and sound when accessible. Record which reels and timestamps were actually reviewed. If inaccessible, say so and request uploaded examples for a closer comparison while continuing with the user's story. Do not claim to have watched unavailable content or copy a creator's distinctive footage, dialogue or identity.
 

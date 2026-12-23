@@ -1,41 +1,34 @@
-# Illustrated folklore horror
+# Painted 2D folklore horror
 
-Use this guide when the user wants illustrated Tamil folklore reels like the supplied reference clips. Reference clips may use flat illustrated artwork or shaded stylized characters. Match the supplied reference’s character proportions, setting, lighting and movement. Their story progression relies on dialogue, clues and delayed reveals. The reviewed clips run about 143 and 161 seconds and show parts 2 and 3 of a six-part story. These observations come from sampled visual frames. Audio performance requires listening separately.
+This is the default horror visual style when the user supplies no other direction. When the user supplies original reels or artwork, use those as the primary visual and story references. Preserve their actual characters, locations, props, dialogue and event order. A reference does not authorize inventing a different plot. Ask only when material conflicts remain.
 
-## Direction
+## Visual identity
 
-Create original artwork and stories. Do not reuse the reference creator's branding, character designs, dialogue or footage. Use a restrained palette of ochre, clay, dark brown, indigo and muted green. Build readable silhouettes and expressive eyes, simple geometric bodies and consistent clothing. Keep the setting culturally coherent through architecture, textiles, objects and village geography. Use subtle paper grain and an optional original decorative border.
+- Hand-painted South Indian folklore illustration with inked contours, textured brushwork, visible paper grain and layered painted shadows.
+- Expressive illustrated faces, readable eyes and natural human proportions. Maintain the same face shape, hair, clothing, age and colors in every shot.
+- Muted indigo, dark teal, charcoal, clay, ochre and warm amber practical light. Preserve shadow detail and readable faces on a phone.
+- Paint locations, objects and characters in the same style. Use foreground, character and background layers for depth. Keep architecture, object scale, light direction and screen direction consistent.
+- Frame wide establishing views, medium acting shots, close-ups of reactions and inserts of meaningful clues. Use motivated camera movement and hard cuts for reveals.
+- Avoid photographic skin, live-action imagery, glossy 3D renders, generic stock imagery and unrelated decorative graphics unless explicitly requested.
 
-When matching the references, plan roughly 2–3 minutes per part and a multi-part arc if the story supports it. Follow a supplied duration or episode count. For shorter reels, compress the beats and preserve the payoff. Never stretch a short thread to fill time.
+## Character performance
 
-## Story and pacing
+Create original character and location reference sheets. Record front, side and three-quarter views, expressions, proportions, costume and lighting. Reuse them across shots and chapters.
 
-- Open with a disturbing question or concrete event in the first few seconds.
-- Establish the characters and village through an illustrated wide shot.
-- Alternate dialogue close-ups, reaction shots, object inserts and wider views.
-- Let a recurring object or sound acquire a new meaning with each appearance.
-- Reveal a consequence and finish with a specific unanswered question.
-- Use a brief title card for the series and part number. Keep it short enough to maintain momentum.
-- If requested, close with a natural follow/comment voiceover and the next part title.
+Animate the action in the frame. Plan anticipation, action and recovery for gestures, head turns, blinking, walking, reaching, sitting and reactions as the story requires. Give fabric, shadows and props independent motion when needed. Check hand contact, foot placement, occlusion and facial continuity.
 
-Map narration to shots. Give each image enough time for viewers to read it and the subtitles. Change framing or reveal a detail when the story advances. Keep pauses around the reveal. Do not fill the timeline with unrelated zooms.
+Use the articulated SVG rig for supported stylized actions and custom joint keys. Its default character is a simple shaded cutout. For the painted reference look, obtain matching layered artwork or authorized 2D animation clips from a capable host. Inspect the actual frames and playback. A camera zoom on a still cannot establish character acting. Report missing animation assets if the host cannot produce them.
 
-## Artwork and movement
+## Continuous season
 
-Create a character sheet with front, side and three-quarter views, expressions and wardrobe. Establish an environment sheet with doorway, windows, well and paths as applicable. Maintain scale and screen direction. Use original designs and record the references in the series bible.
+For a single-watch request, assemble chapters in story order into one master. Preserve the user's source material and the story's established clues. Keep repeated social calls to action, recaps and next-part cards out of the continuous cut unless requested. Use chapter metadata or brief integrated transitions when useful. Honor the requested runtime and aspect ratio. For an under-ten-minute master, keep the final duration below 600 seconds.
 
-Prepare separate background, character, foreground and prop images where useful. For a gesture, create matching poses or short authorized animation clips. For blinking, use aligned open/closed eye artwork or footage. Layer assets in supported scene elements and use subtle motion and camera keys. Check the schema for supported fields. The renderer supports an articulated SVG character rig, image layers and video compositing. Its speech motion is approximate and has no automatic phoneme alignment. Complex movement requires external animation or carefully matched pose changes. Inspect joints, occlusion and continuity.
+When editing existing reels, inspect their visual and audio boundaries before trimming. Retain complete spoken lines and reveals. Preserve original artwork and existing motion. Flattened reels lack independent character layers, so new articulated acting requires matching source layers or newly generated animation. Clearly state which motion was actually created.
 
-Use raster PNG assets with transparent backgrounds when layering. Generate artwork using an authorized provider or supplied assets and record license information. Avoid baking subtitles and titles into artwork. Add them as text and timed captions in the composition.
+## Sound and review
 
-## Sound and language
+Build a continuous horror atmosphere with quiet room tone, a restrained drone, relevant Foley and a recurring original motif. Synchronize footsteps, fabric, doors and other effects to visible actions. Use character.events and audio.cues.sync for authored character markers, and global cues for environmental events.
 
-Use expressive narration in the requested language. If Tamil is requested, write natural spoken Tamil and use a Tamil-capable voice and font. English subtitles can accompany Tamil narration. Prepare translations and phrase timings from the actual recording. Reuse speaker voices where supported. Add restrained village ambience, footsteps, doors, rain or a recurring motif at story events. Use silence before a reveal. Check speech clarity on phone speakers and in mono. The renderer mixes supplied audio; it does not synthesize voices.
+Use audio.mood with a suitable intensity curve. Supply licensed ambience or enable ambienceSynth with a non-neutral mood. Keep dialogue clear and use ducking for music and ambience. Leave brief quiet before reveals. Check the final mix on headphones and mono phone speakers when possible, and measure loudness and true peak.
 
-## Quality and deliverables
-
-Provide the script, shot list, layered asset prompts, series bible and composition when assets exist. Preview expression changes, subtitles, border margins and the reveal on a phone-sized frame. Check the rendered video for discontinuities and readable text. Report unavailable assets and whether audio was actually listened to. Produce MP4 and QA outputs only after a successful render.
-
-## Character animation
-
-For horror reels with acting, follow [the character animation guide](character-animation.md). Use the built-in articulated SVG rig for reusable poses, custom joint timelines and timed travel. Synchronize sound with character event markers and use mood presets for atmospheric mixing. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.
+Review the full edit for identity, movement, shot boundaries, subtitle timing, sound synchronization and readable shadows. Deliver the actual master and QA results when rendered. Report unverified steps and limitations.

@@ -831,7 +831,8 @@
             "particles",
             "logo",
             "code",
-            "progress"
+            "progress",
+            "character"
           ]
         },
         "text": {
@@ -1017,6 +1018,113 @@
         "locale": {
           "type": "string",
           "maxLength": 60
+        },
+        "character": {
+          "type": "object",
+          "properties": {
+            "variant": {
+              "type": "string",
+              "enum": [
+                "adult",
+                "elder"
+              ]
+            },
+            "facing": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right"
+              ]
+            },
+            "prop": {
+              "type": "string",
+              "enum": [
+                "none",
+                "drum"
+              ]
+            },
+            "seed": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10000
+            },
+            "palette": {
+              "type": "object",
+              "properties": {
+                "skin": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "hair": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "cloth": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "accent": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "trim": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                }
+              },
+              "additionalProperties": false
+            },
+            "keys": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "at": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 600
+                  },
+                  "pose": {
+                    "type": "string",
+                    "enum": [
+                      "rest",
+                      "walk",
+                      "listen",
+                      "look-left",
+                      "look-right",
+                      "raise-hand",
+                      "point",
+                      "strike-drum",
+                      "speak",
+                      "recoil",
+                      "crouch"
+                    ]
+                  },
+                  "x": {
+                    "type": "number",
+                    "minimum": -1000,
+                    "maximum": 1000
+                  },
+                  "y": {
+                    "type": "number",
+                    "minimum": -1000,
+                    "maximum": 1000
+                  }
+                },
+                "required": [
+                  "at",
+                  "pose"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 100
+            }
+          },
+          "required": [
+            "keys"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [

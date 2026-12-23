@@ -31,3 +31,7 @@ Output one valid `composition.json` object, no prose or Markdown fences if JSON-
 
 ## Production and quality gates
 Run doctor, validate, preview, inspect contact sheet, correct JSON, render and verify QA JSON. Read audio warnings; inspect visual legibility, brand contrast, watermark on first/last/transition frames, scene timing and audio/video sync. Verify final media via FFprobe. Do not claim that sampled layout checks are comprehensive or that a provider was used unless actually used. Do not present unrendered JSON as a video. Deliver files with summary of chosen defaults, actual render settings and unresolved limitations. In JSON-only mode deliver only valid JSON; otherwise include the video and source composition plus QA artifacts if produced.
+
+## Character animation
+
+For horror reels with acting, follow [the character animation guide](../agents/character-animation.md). Use the built-in articulated SVG rig for supported stylized poses and timed travel. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.

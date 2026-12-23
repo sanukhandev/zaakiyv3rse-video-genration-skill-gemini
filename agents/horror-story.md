@@ -14,7 +14,7 @@ Produce the episode script, timed shot list, continuity notes, visual asset prom
 
 ## Visual approach
 
-Default to original illustrated folklore artwork with layered 2D movement. Follow `agents/illustrated-folklore.md`. Use photorealistic or 3D footage when requested and available. Prepare consistent character poses, backgrounds and props. The compositor can transform layers and assemble footage; external animation is needed for complex acting.
+Default to original illustrated folklore artwork with layered 2D movement. Follow `agents/illustrated-folklore.md`. Use photorealistic or 3D footage when requested and available. Prepare consistent character poses, backgrounds and props. Use the built-in articulated SVG rig for supported acting poses and timed travel. External animation is needed for complex acting.
 
 Choose rendered 3D character footage when the story requires sustained physical acting, camera orbits or complex interactions and an authorized external provider or supplied footage is available. The compositor cannot generate 3D character animation or relight footage. Avoid claiming that a flat image is a 3D model.
 
@@ -50,3 +50,7 @@ Use camera keys for restrained pushes, cuts for shocks and short fades for scene
 2. Review the actual rendered clip for continuity, timing, darkness on a phone, subtitle readability, sound peaks and the pause before the reveal.
 3. Verify the final beat leaves a clear question for the next episode. Check that the episode number and title match the series bible.
 4. Inspect QA output and report missing assets or unverified audio sync. Use the standard fixed watermark and normal export workflow.
+
+## Character animation
+
+For horror reels with acting, follow [the character animation guide](character-animation.md). Use the built-in articulated SVG rig for supported stylized poses and timed travel. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.

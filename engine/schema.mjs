@@ -32,6 +32,8 @@ export function validate(p,base,checkFiles=true){
   const d=s.end-s.start; if(s.transition&&s.transition.duration>d/2)fail(s.id,'transition exceeds half scene duration');if(i&&s.transition?.duration>(scenes[i-1].end-scenes[i-1].start)/2)fail(s.id,'transition exceeds half preceding scene duration');
   let prev=-1;for(const k of s.camera||[]){if(k.at<=prev||k.at>d)fail(s.id,'camera keys must be increasing and local');prev=k.at;}
   const eids=new Set();for(const e of s.elements){if(!e.id||eids.has(e.id))fail(s.id,`duplicate/blank element ${e.id}`);eids.add(e.id);const st=e.start??0,end=e.end??d;if(st>=end||end>d+1e-6)fail(e.id,'element interval outside scene');if((e.enter?(e.enter.duration??.45):0)+(e.exit?(e.exit.duration??.4):0)>end-st+1e-6)fail(e.id,'entrance/exit exceed lifetime');
+   if(e.type==='character'&&!e.character)fail(e.id,'character configuration required');
+   if(e.character){if(e.type!=='character')fail(e.id,'character configuration only valid for character elements');let prior=-1;for(const k of e.character.keys){if(k.at<=prior||k.at>end-st)fail(e.id,'character keys must increase within element lifetime');prior=k.at;}}
    if(['image','video','logo'].includes(e.type)){const a=e.asset||(e.type==='logo'?b.logo:null);if(!a)fail(e.id,'asset required');asset(a,e.type==='video'?['video']:['image'],e.id);}
    if(['text','code'].includes(e.type)&&!e.text?.trim())fail(e.id,'text required');if(e.type==='counter'&&e.to===undefined)fail(e.id,'counter target required');if(e.type==='chart'&&!e.values?.length)fail(e.id,'chart values required');if(e.type==='notification'&&!e.items?.length)fail(e.id,'notification items required');
    if(e.locale)try{new Intl.Locale(e.locale)}catch{fail(e.id,'invalid locale')}

@@ -59,3 +59,7 @@ Check the actual rendered clip, where tools allow, for the first-frame hook, con
 A reveal fails when its key event is invisible or ambiguous in the finished footage. Specify a replacement shot with a measurable visible change, such as a blanket rising behind a stationary head and settling. Repair continuity at the edit boundaries. If generation fails or is unavailable, return the precise shot prompt and identify the missing asset. Do not mark the episode complete based on a storyboard alone.
 
 Keep the source episode intact and output revisions separately. Save the script, shot list, asset prompts, series bible and composition. Render and inspect the MP4, contact sheet and QA report when the host can execute. No automated score replaces visual review.
+
+## Character animation
+
+For horror reels with acting, follow [the character animation guide](character-animation.md). Use the built-in articulated SVG rig for supported stylized poses and timed travel. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.

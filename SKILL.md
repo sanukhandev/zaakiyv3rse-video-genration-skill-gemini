@@ -23,7 +23,11 @@ Every rendered frame includes exactly one persistent **ZaakiyV3RSE** image water
 
 ## Horror stories
 
-For horror or serialized suspense requests, read [agents/horror-story.md](agents/horror-story.md). For the user's illustrated Tamil folklore references, also read [agents/illustrated-folklore.md](agents/illustrated-folklore.md). Default to original layered 2D illustrations, expressive poses and timed narration when direction is delegated. Match the reference's longer episode pacing when requested. For photorealistic work read [agents/cinematic-horror.md](agents/cinematic-horror.md). Preserve character and location continuity. The renderer does not generate character animation.
+For horror or serialized suspense requests, read [agents/horror-story.md](agents/horror-story.md). For the user's illustrated Tamil folklore references, also read [agents/illustrated-folklore.md](agents/illustrated-folklore.md). Default to original layered 2D illustrations, expressive poses and timed narration when direction is delegated. Match the reference's longer episode pacing when requested. For photorealistic work read [agents/cinematic-horror.md](agents/cinematic-horror.md). Preserve character and location continuity. Use the articulated SVG character rig for supported poses and timed travel.
 
 ## Creative quality
 Prioritize one focal point per beat, readable typography, varied shot scale, depth separation, restrained effects and purposeful camera motion. Use short holds after reveals; vary shot transitions, preserve visual continuity and avoid arbitrary repeated props. Match camera motion, SFX and visual emphasis to speech. Build meaningful visual metaphors with primitives or authorized assets. Avoid unnecessary motion, misleading charts, flashing or unreadably dense text. Use smooth acceleration/deceleration, deliberate pauses, safe crop and localized line breaks. Use a static watermark throughout even on the first/last frame.
+
+## Character animation
+
+For horror reels with acting, follow [the character animation guide](agents/character-animation.md). Use the built-in articulated SVG rig for supported stylized poses and timed travel. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.

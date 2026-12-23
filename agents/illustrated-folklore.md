@@ -1,6 +1,6 @@
 # Illustrated folklore horror
 
-Use this guide when the user wants illustrated Tamil folklore reels like the supplied reference clips. The reference clips show flat 2D village characters, earthy geometric backgrounds, textured surfaces, decorative borders, English captions and episodic title cards. Their story progression relies on dialogue, clues and delayed reveals. The reviewed clips run about 143 and 161 seconds and show parts 2 and 3 of a six-part story. These observations come from sampled visual frames. Audio performance requires listening separately.
+Use this guide when the user wants illustrated Tamil folklore reels like the supplied reference clips. Reference clips may use flat illustrated artwork or shaded stylized characters. Match the supplied reference’s character proportions, setting, lighting and movement. Their story progression relies on dialogue, clues and delayed reveals. The reviewed clips run about 143 and 161 seconds and show parts 2 and 3 of a six-part story. These observations come from sampled visual frames. Audio performance requires listening separately.
 
 ## Direction
 
@@ -24,7 +24,7 @@ Map narration to shots. Give each image enough time for viewers to read it and t
 
 Create a character sheet with front, side and three-quarter views, expressions and wardrobe. Establish an environment sheet with doorway, windows, well and paths as applicable. Maintain scale and screen direction. Use original designs and record the references in the series bible.
 
-Prepare separate background, character, foreground and prop images where useful. For a gesture, create matching poses or short authorized animation clips. For blinking, use aligned open/closed eye artwork or footage. Layer assets in supported scene elements and use subtle motion and camera keys. Check the schema for supported fields. The renderer can transform image layers and composite video. It has no skeletal character rig or automatic lip sync. Complex movement requires external animation or carefully matched pose changes. Inspect joints, occlusion and continuity.
+Prepare separate background, character, foreground and prop images where useful. For a gesture, create matching poses or short authorized animation clips. For blinking, use aligned open/closed eye artwork or footage. Layer assets in supported scene elements and use subtle motion and camera keys. Check the schema for supported fields. The renderer supports an articulated SVG character rig, image layers and video compositing. Its speech motion is approximate and has no automatic phoneme alignment. Complex movement requires external animation or carefully matched pose changes. Inspect joints, occlusion and continuity.
 
 Use raster PNG assets with transparent backgrounds when layering. Generate artwork using an authorized provider or supplied assets and record license information. Avoid baking subtitles and titles into artwork. Add them as text and timed captions in the composition.
 
@@ -35,3 +35,7 @@ Use expressive narration in the requested language. If Tamil is requested, write
 ## Quality and deliverables
 
 Provide the script, shot list, layered asset prompts, series bible and composition when assets exist. Preview expression changes, subtitles, border margins and the reveal on a phone-sized frame. Check the rendered video for discontinuities and readable text. Report unavailable assets and whether audio was actually listened to. Produce MP4 and QA outputs only after a successful render.
+
+## Character animation
+
+For horror reels with acting, follow [the character animation guide](character-animation.md). Use the built-in articulated SVG rig for supported stylized poses and timed travel. For shaded 3D acting or precise prop contact, use authorized generated or supplied footage and verify actual motion. The renderer cannot generate 3D meshes. Inspect identity, anatomy, foot contact and continuity.

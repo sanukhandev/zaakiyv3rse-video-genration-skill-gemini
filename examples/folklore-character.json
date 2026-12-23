@@ -1,0 +1,178 @@
+{
+  "version": "1.0",
+  "project": {
+    "title": "Folklore character acting demo",
+    "locale": "en-US",
+    "direction": "auto",
+    "duration": 6,
+    "fps": 24,
+    "width": 540,
+    "height": 960,
+    "scale": 1,
+    "workers": 2,
+    "seed": 42,
+    "format": "mp4",
+    "maxSizeMB": 20,
+    "crf": 18,
+    "preset": "ultrafast",
+    "quality": "png"
+  },
+  "brand": {
+    "name": "ZaakiyV3RSE",
+    "theme": {
+      "background": "#142335",
+      "surface": "#263C4C",
+      "text": "#F8FAFC",
+      "muted": "#A9B6CB",
+      "primary": "#D3AA60",
+      "secondary": "#8B9BFF",
+      "accent": "#B45238",
+      "glow": "#456678"
+    },
+    "fonts": {
+      "display": {
+        "family": "Noto Sans"
+      },
+      "body": {
+        "family": "Noto Sans"
+      },
+      "mono": {
+        "family": "monospace"
+      },
+      "fallbacks": [
+        "Noto Sans Malayalam",
+        "Noto Sans Arabic",
+        "sans-serif"
+      ]
+    },
+    "guidelines": {
+      "tone": "Precise, elegant, technical",
+      "visualStyle": "Editorial dark studio, restrained luminous accents",
+      "avoid": [
+        "Clutter",
+        "unverified statistics",
+        "unlicensed assets"
+      ],
+      "safeZone": {
+        "top": 0.1,
+        "bottom": 0.17,
+        "left": 0.09,
+        "right": 0.09
+      },
+      "logoClearSpace": 28,
+      "logoPosition": "none",
+      "logoSize": 100
+    },
+    "watermark": {
+      "text": "ZaakiyV3RSE",
+      "opacity": 0.001,
+      "position": "bottom-left",
+      "color": "#F8FAFC",
+      "fontSize": 28,
+      "margin": 40
+    }
+  },
+  "assets": [
+    {
+      "id": "village",
+      "path": "folklore/village-night.svg",
+      "kind": "image",
+      "license": "Original artwork for this project, MIT"
+    }
+  ],
+  "audio": {
+    "voiceSpeed": 1,
+    "voiceGain": 1,
+    "musicGain": 0.12,
+    "ducking": true,
+    "lufs": -14,
+    "truePeak": -1.5,
+    "lra": 9,
+    "bitrateKbps": 192,
+    "cues": []
+  },
+  "scenes": [
+    {
+      "id": "night",
+      "start": 0,
+      "end": 6,
+      "background": "solid",
+      "elements": [
+        {
+          "id": "village",
+          "type": "image",
+          "asset": "village",
+          "x": 0,
+          "y": 0,
+          "width": 1000,
+          "height": 1000,
+          "fit": "cover",
+          "decorative": true
+        },
+        {
+          "id": "elder",
+          "type": "character",
+          "x": 0,
+          "y": 270,
+          "width": 590,
+          "height": 640,
+          "decorative": true,
+          "character": {
+            "variant": "elder",
+            "facing": "right",
+            "prop": "drum",
+            "seed": 2,
+            "palette": {
+              "skin": "#b87b50",
+              "hair": "#d5cfbf",
+              "cloth": "#293649",
+              "accent": "#aa4736",
+              "trim": "#d7aa50"
+            },
+            "keys": [
+              {
+                "at": 0,
+                "pose": "walk",
+                "x": 0
+              },
+              {
+                "at": 2,
+                "pose": "walk",
+                "x": 330
+              },
+              {
+                "at": 2.5,
+                "pose": "rest",
+                "x": 330
+              },
+              {
+                "at": 3.1,
+                "pose": "look-left"
+              },
+              {
+                "at": 3.8,
+                "pose": "listen"
+              },
+              {
+                "at": 4.5,
+                "pose": "strike-drum"
+              },
+              {
+                "at": 4.9,
+                "pose": "rest"
+              },
+              {
+                "at": 5.5,
+                "pose": "recoil"
+              },
+              {
+                "at": 6,
+                "pose": "rest"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
